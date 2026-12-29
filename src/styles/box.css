@@ -1,0 +1,47 @@
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    border-radius: 10%;
+    width: 300px;
+    height: 200px;
+    color: white;
+    user-select: none;
+    cursor: pointer;
+    font-size: larger;
+    transition: all 0.3s ease;
+    margin: 5px
+}
+.button-img{
+    width: 30%;
+    height: 40%;
+    margin-bottom: 4%;
+    transition: all 0.3s ease-in;
+
+}
+
+.box:hover .button-img{
+    width: 40%;
+    height: 50%;
+}
+.box:active .button-img{
+    width: 30%;
+    height: 40%;
+}
+
+.button-img{
+    padding-left: auto;
+    padding-right: auto;
+}
+
+.blue{
+    background-color: rgb(30, 182, 214);
+}
+.green{
+    background-color: #96ca4c;
+}
+.red{
+    background-color: #cf2e2e;
+}
